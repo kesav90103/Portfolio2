@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+
+# Local reference material (not part of the site)
+screenshots/
+Screenshot *.png
+Chennakesava_Naidu_Bandaru_Resume.pdf
+PROJECT DOCUMENTATION.pdf
